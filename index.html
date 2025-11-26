@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinyl Runner - Rhythm Side-Scroller</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-container">
+    <!-- Start Screen -->
+    <div id="start-screen" class="screen">
+        <div class="title">
+            <h1>🎵 VINYL RUNNER</h1>
+            <p class="subtitle">Run to the rhythm</p>
+        </div>
+        <button id="start-btn" class="btn-primary">Start Game</button>
+        <div class="high-score">High Score: <span id="display-high-score">0</span></div>
+    </div>
+
+    <!-- Game Canvas -->
+    <canvas id="game-canvas"></canvas>
+
+    <!-- Game UI Overlay -->
+    <div id="game-ui" class="hidden">
+        <div class="ui-top">
+            <div class="score-display">
+                <span class="label">Score</span>
+                <span id="score">0</span>
+            </div>
+            <div class="combo-display">
+                <span class="label">Combo</span>
+                <span id="combo">x1</span>
+            </div>
+        </div>
+        <div class="ui-bottom">
+            <div class="controls-hint">
+                <kbd>SPACE</kbd> or <kbd>TAP</kbd> to Jump (Double Jump Available!)
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="game-over-screen" class="screen hidden">
+        <div class="game-over-content">
+            <h2>Game Over!</h2>
+            <div class="final-score">
+                <span class="label">Final Score</span>
+                <span id="final-score">0</span>
+            </div>
+            <div class="new-high-score hidden" id="new-high-score">
+                🎉 New High Score! 🎉
+            </div>
+            <button id="restart-btn" class="btn-primary">Play Again</button>
+            <button id="share-btn" class="btn-secondary">Share Score</button>
+        </div>
+    </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
